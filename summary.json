@@ -1,0 +1,32 @@
+{
+    "generated_at": "2026-12-04 16:11:11",
+    "total_transactions": 6,
+    "total_spent": 7350.0,
+    "highest_spending_category": "Food",
+    "categories": [
+        {
+            "category": "Food",
+            "transactions": 2,
+            "total": 4050.0,
+            "percentage": 55.1
+        },
+        {
+            "category": "Bills",
+            "transactions": 1,
+            "total": 1200.0,
+            "percentage": 16.33
+        },
+        {
+            "category": "Transport",
+            "transactions": 2,
+            "total": 1150.0,
+            "percentage": 15.65
+        },
+        {
+            "category": "Shopping",
+            "transactions": 1,
+            "total": 950.0,
+            "percentage": 12.93
+        }
+    ]
+}
